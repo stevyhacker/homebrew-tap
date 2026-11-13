@@ -1,6 +1,6 @@
 cask "lokalbot" do
-  version "0.12.3"
-  sha256 "e4cf3a49db397dbecc929ec32f22083bcc6d02e2666b55c81423a9e2e6cd3817"
+  version "0.13.0"
+  sha256 "820d6ce8942c38b70801a3d98de027f3da7d9980d7473ca175facde51238a229"
 
   url "https://github.com/stevyhacker/lokalbot/releases/download/v#{version}/LokalBot-#{version}-macos-arm64.dmg"
   name "LokalBot"
