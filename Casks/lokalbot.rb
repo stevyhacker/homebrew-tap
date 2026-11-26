@@ -4,7 +4,7 @@ cask "lokalbot" do
 
   url "https://github.com/stevyhacker/lokalbot/releases/download/v#{version}/LokalBot-#{version}-macos-arm64.dmg"
   name "LokalBot"
-  desc "Find what you said or saw on your Mac"
+  desc "Local-first AI meeting notes, search, dictation, and MCP"
   homepage "https://www.lokalbot.com/"
 
   livecheck do
